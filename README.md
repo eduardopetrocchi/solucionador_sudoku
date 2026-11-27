@@ -1,84 +1,53 @@
-TEST MARKER CONTENT
 # Solucionador de Sudoku
 
-Este é um simples solucionador de Sudoku implementado em Python usando o algoritmo de backtracking.
+Solucionador de Sudoku em Python usando o algoritmo de backtracking.
 
-## Como Usar
+## Como usar
 
-1. Clone o repositório para o seu sistema local:
+1. Clone o repositório:
 
-    ```bash
-    git clone https://github.com/seu-usuario/sudoku-solver.git
-    ```
+```bash
+git clone https://github.com/eduardopetrocchi/solucionador_sudoku.git
+cd solucionador_sudoku
+```
 
-2. Navegue até o diretório do projeto:
+2. Execute o script:
 
-    ```bash
-    cd sudoku-solver
-    ```
+```bash
+python solucionador_sudoku.py
+```
 
-3. Crie um ambiente virtual (opcional, mas recomendado):
+## Dependências
 
-    ```bash
-    python -m venv venv
-    ```
+Nenhuma dependência externa — apenas a biblioteca padrão do Python.
 
-4. Ative o ambiente virtual:
+## Exemplo de uso
 
-    - No Windows:
+```python
+sudoku_example = [
+    [8, 0, 0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 3, 6, 0, 0, 0, 0, 0],
+    [0, 7, 0, 0, 9, 0, 2, 0, 0],
+    [0, 5, 0, 0, 0, 7, 0, 0, 0],
+    [0, 0, 0, 0, 4, 5, 7, 0, 0],
+    [0, 0, 0, 1, 0, 0, 0, 3, 0],
+    [0, 0, 1, 0, 0, 0, 0, 6, 8],
+    [0, 0, 8, 5, 0, 0, 0, 1, 0],
+    [0, 9, 0, 0, 0, 0, 4, 0, 0],
+]
 
-        ```bash
-        venv\Scripts\activate
-        ```
-
-    - No Linux ou macOS:
-
-        ```bash
-        source venv/bin/activate
-        ```
-
-5. Instale as dependências:
-
-    ```bash
-    pip install -r requirements.txt
-    ```
-
-6. Execute o script do Sudoku Solver:
-
-    ```bash
-    python sudoku_solver.py
-    ```
-
-## Exemplos de Uso
-
-- Sudoku exemplo com solução:
-
-    ```python
-    sudoku_example = [
-        [8, 0, 0, 0, 0, 0, 0, 0, 0],
-        [0, 0, 3, 6, 0, 0, 0, 0, 0],
-        [0, 7, 0, 0, 9, 0, 2, 0, 0],
-        [0, 5, 0, 0, 0, 7, 0, 0, 0],
-        [0, 0, 0, 0, 4, 5, 7, 0, 0],
-        [0, 0, 0, 1, 0, 0, 0, 3, 0],
-        [0, 0, 1, 0, 0, 0, 0, 6, 8],
-        [0, 0, 8, 5, 0, 0, 0, 1, 0],
-        [0, 9, 0, 0, 0, 0, 4, 0, 0],
-    ]
-
-    print(resolver_sudoku(sudoku_example))
-    print(sudoku_example)
-    ```
+print(resolver_sudoku(sudoku_example))
+print(sudoku_example)
+```
 
 ## Contribuições
 
-Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou enviar pull requests.
+Contribuições são bem-vindas! Abra uma issue ou envie um pull request.
 
 ## Licença
 
-Este projeto está licenciado sob a [MIT License](LICENSE).
+Distribuído sob a [MIT License](LICENSE).
 
-## Autores
+## Autor
 
-- [@eduardopetrocchi](https://www.github.com/eduardopetrocchi)
-
+[Eduardo Petrocchi](https://github.com/eduardopetrocchi)
